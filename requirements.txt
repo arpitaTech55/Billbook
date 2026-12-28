@@ -9,3 +9,4 @@ pillow
 anthropic
 pytest
 httpx
+psycopg[binary]
