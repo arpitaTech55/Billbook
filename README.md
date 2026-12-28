@@ -19,8 +19,10 @@ Without Docker: install Tesseract, then `pip install -r requirements.txt` and `u
     python -m pytest
     python evaluate.py
 
-## Accuracy
-Add your measured results here.
+## Live Demo
+[Open Billbook](https://your-app.onrender.com)
+
+*Hosted on a free plan, so the first load may take up to a minute.*
 
 ## Limitations
 Rule-based mode suits simple printed layouts. Handwritten bills are unreliable. This is a learning project, not hardened for public hosting (no rate limiting or HTTPS).
